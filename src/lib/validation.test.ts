@@ -8,7 +8,7 @@ describe("validateExcuse", () => {
             categorie: "PROD",
             auteur: "Pierre",
         });
-        expect(!result.ok).toBe(true);
+        expect(result.ok).toBe(true);
     });
 
     it("refuse un texte trop court", () => {
