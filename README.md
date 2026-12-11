@@ -2,9 +2,9 @@
 # La boîte à excuses du dev
 TP3 Automatisation — BUT INFO 3. Suivez l'énoncé du TP.
 ## Équipe
-| Nom             | Rôle                                |
-|TOPAL Fatih      | Propriétaire Git & les 1ères parties|
-|FEISTHAUER Simon | les 2èmes parties |
+| Nom             | Rôle                                |<br>
+|TOPAL Fatih      | Propriétaire Git & les 1ères parties|<br>
+|FEISTHAUER Simon | les 2èmes parties |<br>
 ## Production
 URL : https://vercel.com/capitainekiwi88-glitchs-projects/boite-a-excuse-du-dev/8vwLvcxMjjqALDQCEJyRiM3F1jGZ
 ## Lancer le projet en local
